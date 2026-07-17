@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 ## main: criação arquivo
 
 > está linha foi criada na dev
@@ -9,3 +10,6 @@
 > ```javascript
 > console.log("Hello World");
 > ```
+=======
+## main: criação arquivo
+>>>>>>> parent of c99c88f (dev - adição de nova linha)
